@@ -1,0 +1,7 @@
+interface:
+  display_name: "cheek ui"
+  short_description: "Desktop Figma MCP-first visual acceptance"
+  default_prompt: "Use $cheek-ui to compare a Figma design with a real page screenshot. If given a Figma URL or node, resolve the design image through desktop Figma MCP first, save it locally, then run the audit and return the HTML diff report."
+
+policy:
+  allow_implicit_invocation: true
